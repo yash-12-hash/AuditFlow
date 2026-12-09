@@ -1,0 +1,72 @@
+{
+  "generated_at": "2026-12-09T14:44:18.180235+00:00",
+  "disclaimer": "AuditFlow AI Pre-Filing Verification Report. This report reflects internal consistency and format checks only. It does NOT represent official customs certification or legal compliance.",
+  "shipment": {
+    "id": "a4d387a8-f9a9-46dd-85f1-d7e43c815df7",
+    "reference_number": "DEMO-001",
+    "direction": "import",
+    "exporter_name": "HansTech GmbH",
+    "importer_name": "Bharat Precision Imports Pvt Ltd",
+    "origin_country": "Germany",
+    "destination_country": "India",
+    "status": "verified_failed"
+  },
+  "document_inventory": [
+    {
+      "document_id": "d5c050b8-b371-4ac0-b787-09c09652ca51",
+      "document_type": "commercial_invoice",
+      "current_version": 1,
+      "filename": "invoice.pdf",
+      "sha256": "ae4921bcb85588308b6a642fe7f47a3e31477c1261e00182a99efe67b160c80e",
+      "processing_status": "completed"
+    },
+    {
+      "document_id": "9730b0fd-a5c3-45a5-9731-0db2230858ed",
+      "document_type": "packing_list",
+      "current_version": 2,
+      "filename": "packing_v2.pdf",
+      "sha256": "870b7841408166cc2ed3396f8d5c7e664e24b1bde14f3acfd5f37aaa9593773b",
+      "processing_status": "completed"
+    },
+    {
+      "document_id": "0beb7b13-2850-46fe-9439-6941cc384c34",
+      "document_type": "bill_of_lading",
+      "current_version": 1,
+      "filename": "bl.pdf",
+      "sha256": "de860c713c09e24321195903aadb1a31645157e4f1f02c53e15f60f32058bcb7",
+      "processing_status": "completed"
+    },
+    {
+      "document_id": "b145e1a4-d8fc-48b9-ab24-02397832a9ad",
+      "document_type": "certificate_of_origin",
+      "current_version": 1,
+      "filename": "coo.pdf",
+      "sha256": "90906da851f9619984747c3589fe0109ec1cb9233965cc7f6a74ec108d7ede58",
+      "processing_status": "completed"
+    }
+  ],
+  "verification_run": {
+    "id": "e75006b1-5644-4ebb-a164-4c3cc39681b0",
+    "run_number": 2,
+    "overall_result": "FAIL",
+    "internal_review_score": 20.0,
+    "score_formula_version": "v1.0"
+  },
+  "findings": [
+    {
+      "id": "faa54911-9bc9-463a-b402-d190ac26a4f1",
+      "rule_code": "R2",
+      "rule_version": "1.0.0",
+      "severity": "high",
+      "status": "open",
+      "title": "Country-of-origin mismatch across documents",
+      "expected_value": "commercial_invoice: Germany (DE)",
+      "observed_value": "certificate_of_origin: Vietnam (VN)",
+      "absolute_difference": "Origin conflict",
+      "relative_difference": null,
+      "explanation": "commercial_invoice states origin 'Germany', whereas certificate_of_origin states 'Vietnam'. Origin discrepancy requires human review.",
+      "suggested_action": "Verify the true country of origin with the exporter/chamber of commerce and submit a corrected document."
+    }
+  ],
+  "review_decisions": []
+}

@@ -1,0 +1,2 @@
+shipment_ref,finding_id,rule_code,rule_version,severity,status,title,expected_value,observed_value,absolute_difference,relative_difference,explanation
+DEMO-001,f3d5ca78-441c-4761-9cf6-0b6e67c2c65a,R2,1.0.0,high,open,Country-of-origin mismatch across documents,commercial_invoice: Germany (DE),certificate_of_origin: Vietnam (VN),Origin conflict,,"commercial_invoice states origin 'Germany', whereas certificate_of_origin states 'Vietnam'. Origin discrepancy requires human review."

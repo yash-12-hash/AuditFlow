@@ -1,0 +1,162 @@
+{
+  "consoleErrors": [],
+  "mobileOverflow": false,
+  "responsiveChecks": [
+    {
+      "viewport": "desktop_1920",
+      "overflow": false
+    },
+    {
+      "viewport": "laptop_1366",
+      "overflow": false
+    },
+    {
+      "viewport": "tablet_768",
+      "overflow": false
+    },
+    {
+      "viewport": "mobile_375",
+      "overflow": false
+    }
+  ],
+  "pages": [
+    {
+      "label": "light:/",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "light:/login",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "light:/register",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "light:/dashboard",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/shipments",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/shipments/new",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/findings",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/rules",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/research",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/reports",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/audit-logs",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/settings",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/system",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/shipments/0ca2b37a-dca5-4872-a342-e587c217ceee",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/shipments/0ca2b37a-dca5-4872-a342-e587c217ceee/compare",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "dark:/dashboard",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "dark:/shipments",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "dark:/shipments/0ca2b37a-dca5-4872-a342-e587c217ceee",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "dark:/shipments/0ca2b37a-dca5-4872-a342-e587c217ceee/compare",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "dark:/findings",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "dark:/settings",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    }
+  ]
+}

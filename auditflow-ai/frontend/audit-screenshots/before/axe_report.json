@@ -1,0 +1,623 @@
+{
+  "consoleErrors": [],
+  "mobileOverflow": true,
+  "pages": [
+    {
+      "label": "light:/",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "light:/login",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": []
+    },
+    {
+      "label": "light:/register",
+      "totalViolations": 1,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "label",
+          "impact": "critical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "light:/dashboard",
+      "totalViolations": 1,
+      "contrastViolations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "html": "<div class=\"text-slate-400\">verification_run</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document_version</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document_version</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document_version</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document_version</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:58 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">shipment</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:58 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/shipments",
+      "totalViolations": 1,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 1
+        }
+      ],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/shipments/new",
+      "totalViolations": 2,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "label",
+          "impact": "critical",
+          "count": 2
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 2
+        }
+      ],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/findings",
+      "totalViolations": 3,
+      "contrastViolations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "html": "<span class=\"text-slate-400\">Expected: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Observed: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Difference: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<button type=\"button\" class=\"px-3 py-1.5 rounded bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-medium\">Mark Resolved</button>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #ffffff, background color: #009966, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Expected: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Observed: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Difference: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<button type=\"button\" class=\"px-3 py-1.5 rounded bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-medium\">Mark Resolved</button>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #ffffff, background color: #009966, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "otherViolations": [
+        {
+          "id": "label",
+          "impact": "critical",
+          "count": 1
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 2
+        }
+      ],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/rules",
+      "totalViolations": 1,
+      "contrastViolations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: internal consistency · Method: profile_presence_check</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: internal consistency · Method: normalized_iso_country_equality</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: internal consistency · Method: decimal_relative_difference</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: internal consistency · Method: normalized_kg_tolerance</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: internal consistency · Method: date_validity_window</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: regulatory format · Method: regex_hs_format_and_cross_doc_match</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: internal consistency · Method: token_jaccard_similarity</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: internal consistency · Method: normalized_party_similarity</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: internal consistency · Method: identifier_equality_and_iso6346</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-xs text-slate-400\">Kind: internal consistency · Method: configurable_chronology</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/research",
+      "totalViolations": 1,
+      "contrastViolations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "html": "<div class=\"text-xs text-slate-400 pt-1\">Latency: 3.041 ms · Peak Mem: 12.49 KB</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/reports",
+      "totalViolations": 1,
+      "contrastViolations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "html": "<div class=\"p-10 text-center text-sm text-slate-400\">No reports generated yet. Open a shipment and export PDF, CSV, or JSON.</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/audit-logs",
+      "totalViolations": 1,
+      "contrastViolations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">09035380</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">53d2a744</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">53d2a744</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">761f5f3b</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">761f5f3b</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">ebf35542</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">ebf35542</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">4bb88d66</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">4bb88d66</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">50566a62</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<td class=\"px-4 py-2.5 font-mono text-slate-400\">2b828c84</td>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/settings",
+      "totalViolations": 2,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "label",
+          "impact": "critical",
+          "count": 2
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 2
+        }
+      ],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/system",
+      "totalViolations": 0,
+      "contrastViolations": [],
+      "otherViolations": [],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/shipments/new",
+      "totalViolations": 2,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "label",
+          "impact": "critical",
+          "count": 2
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 2
+        }
+      ],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "light:/shipments/new/compare",
+      "totalViolations": 1,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 2
+        }
+      ],
+      "horizontalOverflowDesktop": false
+    },
+    {
+      "label": "dark:/dashboard",
+      "totalViolations": 1,
+      "contrastViolations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "html": "<div class=\"text-slate-400\">verification_run</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document_version</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document_version</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document_version</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document_version</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:59 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">document</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:58 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<div class=\"text-slate-400\">shipment</div>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400 shrink-0\">2:27:58 PM</span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.63 (foreground color: #90a1b9, background color: #ffffff, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "otherViolations": []
+    },
+    {
+      "label": "dark:/shipments",
+      "totalViolations": 1,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 1
+        }
+      ]
+    },
+    {
+      "label": "dark:/shipments/new",
+      "totalViolations": 2,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "label",
+          "impact": "critical",
+          "count": 2
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "label": "dark:/shipments/new/compare",
+      "totalViolations": 1,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "label": "dark:/findings",
+      "totalViolations": 3,
+      "contrastViolations": [
+        {
+          "id": "color-contrast",
+          "impact": "serious",
+          "nodes": [
+            {
+              "html": "<span class=\"text-slate-400\">Expected: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Observed: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Difference: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<button type=\"button\" class=\"px-3 py-1.5 rounded bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-medium\">Mark Resolved</button>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #ffffff, background color: #009966, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Expected: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Observed: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<span class=\"text-slate-400\">Difference: </span>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 2.51 (foreground color: #90a1b9, background color: #f8fafc, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            },
+            {
+              "html": "<button type=\"button\" class=\"px-3 py-1.5 rounded bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-medium\">Mark Resolved</button>",
+              "failureSummary": "Fix any of the following:\n  Element has insufficient color contrast of 3.65 (foreground color: #ffffff, background color: #009966, font size: 9.0pt (12px), font weight: normal). Expected contrast ratio of 4.5:1"
+            }
+          ]
+        }
+      ],
+      "otherViolations": [
+        {
+          "id": "label",
+          "impact": "critical",
+          "count": 1
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 2
+        }
+      ]
+    },
+    {
+      "label": "dark:/settings",
+      "totalViolations": 2,
+      "contrastViolations": [],
+      "otherViolations": [
+        {
+          "id": "label",
+          "impact": "critical",
+          "count": 2
+        },
+        {
+          "id": "select-name",
+          "impact": "critical",
+          "count": 2
+        }
+      ]
+    }
+  ]
+}
